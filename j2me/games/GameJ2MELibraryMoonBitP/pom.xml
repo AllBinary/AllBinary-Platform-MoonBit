@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMMoonBit</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMMoonBit</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryMoonBitM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryMoonBitM</module>
+        <!--
+        <module>../../../../working_thirdpartymoonbit/security/BouncyCastleDESJavaLibraryMoonBitM</module>
+        <module>../../../../working_thirdpartymoonbit/communication/XmlRpc/XmlRpcJavaLibraryMoonBitM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryMoonBitM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryMoonBitM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryMoonBitM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryMoonBitM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryMoonBitM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryMoonBitM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryMoonBitM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryMoonBitM</module>
+
+        <module>../../DebugJavaLibraryMoonBitM</module>             
+        <module>../../ResourceLibraryMoonBitM</module>
+        <module>../../ResourceJ2MEJavaLibraryMoonBitM</module>
+        <!--<module>../../AndroidResourceLibraryMoonBitM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryMoonBitM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryMoonBitM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryMoonBitM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryMoonBitM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryMoonBitM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryMoonBitM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryMoonBitM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryMoonBitM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryMoonBitM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryMoonBitM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryMoonBitM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryMoonBitM</module>
+
+        <module>../../games/GameInputLibraryMoonBitM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryMoonBitM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryMoonBitM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryMoonBitM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryMoonBitM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryMoonBitM</module>   
+        <module>../../games/GameConfigurationJavaLibraryMoonBitM</module>
+
+        <module>../../games/GameIntermissionLibraryMoonBitM</module>
+
+        <module>../../GroupLibraryMoonBitM</module>
+
+        <module>../../input/NoSensorJavaLibraryMoonBitM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryMoonBitM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryMoonBitM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryMoonBitM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryMoonBitM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryMoonBitM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryMoonBitM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryMoonBitM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryMoonBitM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryMoonBitM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryMoonBitM</module>
+        <module>../../input/MotionGestureJavaLibraryMoonBitM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryMoonBitM</module>
+
+        <module>../../games/GameInputPersistanceLibraryMoonBitM</module>
+        <module>../../games/GameInputNoPersistanceLibraryMoonBitM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryMoonBitM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryMoonBitM</module>
+        <module>../../input/NoGyroSensorJavaLibraryMoonBitM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryMoonBitM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryMoonBitM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryMoonBitM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryMoonBitM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryMoonBitM</module>
+        <module>../../media/sound/SoundJ2MELibraryMoonBitM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryMoonBitM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryMoonBitM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryMoonBitM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryMoonBitM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryMoonBitM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryMoonBitM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryMoonBitM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryMoonBitM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryMoonBitM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryMoonBitM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryMoonBitM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryMoonBitM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryMoonBitM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryMoonBitM</module>
+        <module>../../games/GameResourceJavaLibraryMoonBitM</module>
+        <module>../../games/GameSoundsJavaLibraryMoonBitM</module>
+
+        <module>../../input/TouchInputLibraryMoonBitP</module>
+
+        <module>../../media/MediaDataMoonBitM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryMoonBitM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryMoonBitM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryMoonBitM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryMoonBitM</module>
+
+        <module>../../FullScreenNoneJavaLibraryMoonBitM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryMoonBitM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryMoonBitM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryMoonBitM</module>
+
+        <module>../../lib/TrigJ2MELibraryMoonBitM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryMoonBitM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryMoonBitM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryMoonBitM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryMoonBitM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryMoonBitM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryMoonBitM</module>
+
+        <module>../GameNotificationJavaLibraryMoonBitM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryMoonBitM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryMoonBitM</module>
+        <module>../SWTJavaLibraryMoonBitM</module>
+        <module>../GameJ2MELibraryMoonBitM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOMoonBitM</module>
+        -->
+    
+    </modules>
+
+</project>
+

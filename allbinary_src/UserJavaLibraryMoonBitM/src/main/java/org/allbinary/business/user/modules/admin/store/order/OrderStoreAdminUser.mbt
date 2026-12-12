@@ -1,0 +1,83 @@
+// Generated Code Do Not Modify
+
+//@class JcOrderStoreAdminUser class
+//@sel Z_jinit__JcOrderStoreAdminUser_0
+//@sel Z_jinit__JcOrderStoreAdminUser_1
+//@sel Z_jm__validateSession_1
+//@sel Z_jm__updateSession_1
+let jsv_JcOrderStoreAdminUser : FixedArray[JV] = [Null]
+let jci_JcOrderStoreAdminUser : Ref[Bool] = { val: false }
+let jdc_JcOrderStoreAdminUser : Ref[JDesc?] = { val: None }
+fn jdesc_JcOrderStoreAdminUser() -> JDesc {
+  match jdc_JcOrderStoreAdminUser.val {
+    Some(d) => d
+    None => {
+      let d = jr_desc_new("JcOrderStoreAdminUser", "org.allbinary.business.user.modules.admin.store.order", "class", jhas_JcOrderStoreAdminUser, jdisp_JcOrderStoreAdminUser, jnewi_JcOrderStoreAdminUser)
+      jdc_JcOrderStoreAdminUser.val = Some(d)
+      d.set_super(jdesc_JcUser())
+      d.link()
+      d
+    }
+  }
+}
+fn jss_JcOrderStoreAdminUser() -> FixedArray[JV] raise JErr {
+  ignore(s_JcOrderStoreAdminUser_m_jclinit_0())
+  jsv_JcOrderStoreAdminUser
+}
+fn jnewi_JcOrderStoreAdminUser() -> JV raise JErr {
+  s_JcOrderStoreAdminUser_m_jnew_0()
+}
+fn jhas_JcOrderStoreAdminUser(s : Int) -> Bool {
+  match s {
+    Z_jinit__JcOrderStoreAdminUser_0 | Z_jinit__JcOrderStoreAdminUser_1 | Z_jm__validateSession_1 | Z_jm__updateSession_1 => true
+    _ => false
+  }
+}
+fn jdisp_JcOrderStoreAdminUser(s : Int, this : JV, a : Array[JV]) -> JV raise JErr {
+  match s {
+    Z_jinit__JcOrderStoreAdminUser_0 => i_JcOrderStoreAdminUser_m_jinit__JcOrderStoreAdminUser_0(this)
+    Z_jinit__JcOrderStoreAdminUser_1 => i_JcOrderStoreAdminUser_m_jinit__JcOrderStoreAdminUser_1(this, a[0])
+    Z_jm__validateSession_1 => i_JcOrderStoreAdminUser_m_jm__validateSession_1(this, a[0])
+    Z_jm__updateSession_1 => i_JcOrderStoreAdminUser_m_jm__updateSession_1(this, a[0])
+    _ => jr_no_method(this, s)
+  }
+}
+fn s_JcOrderStoreAdminUser_m_jclinit_0() -> JV raise JErr {
+  if !jci_JcOrderStoreAdminUser.val {
+    jci_JcOrderStoreAdminUser.val = true
+    ignore(s_JcUser_m_jclinit_0())
+  }
+  Null
+}
+fn s_JcOrderStoreAdminUser_m_jnew_0() -> JV raise JErr {
+  ignore(s_JcOrderStoreAdminUser_m_jclinit_0())
+  return { ignore(s_JcOrderStoreAdminUser_m_jclinit_0()); let jo1 = jr_alloc(jdesc_JcOrderStoreAdminUser(), false); ignore(i_JcOrderStoreAdminUser_m_jinit__JcOrderStoreAdminUser_0(jo1)); jo1 }
+  Null
+}
+fn i_JcOrderStoreAdminUser_m_jinit__JcOrderStoreAdminUser_0(this : JV) -> JV raise JErr {
+  ignore(i_JcUser_m_jinit__JcUser_0(this))
+  Null
+}
+fn s_JcOrderStoreAdminUser_m_jnew_1(a1 : JV) -> JV raise JErr {
+  let mut v_l__userHashMap : JV = a1
+  ignore(s_JcOrderStoreAdminUser_m_jclinit_0())
+  return { let jo1 = v_l__userHashMap; ignore(s_JcOrderStoreAdminUser_m_jclinit_0()); let jo2 = jr_alloc(jdesc_JcOrderStoreAdminUser(), false); ignore(i_JcOrderStoreAdminUser_m_jinit__JcOrderStoreAdminUser_1(jo2, jo1)); jo2 }
+  Null
+}
+fn i_JcOrderStoreAdminUser_m_jinit__JcOrderStoreAdminUser_1(this : JV, a1 : JV) -> JV raise JErr {
+  let mut v_l__userHashMap : JV = a1
+  ignore(i_JcUser_m_jinit__JcUser_1(this, v_l__userHashMap))
+  Null
+}
+fn i_JcOrderStoreAdminUser_m_jm__validateSession_1(this : JV, a1 : JV) -> JV raise JErr {
+  let mut v_l__weblisketSession : JV = a1
+  ignore(jr_supsend(this, jdesc_JcUser(), Z_jm__validateSession_1, [v_l__weblisketSession]))
+  ignore(jr_send(this, Z_jm__updateSession_1, [v_l__weblisketSession]))
+  Null
+}
+fn i_JcOrderStoreAdminUser_m_jm__updateSession_1(this : JV, a1 : JV) -> JV raise JErr {
+  let mut v_l__weblisketSession : JV = a1
+  ignore(jr_send(v_l__weblisketSession, Z_jm__setStoreName_1, [jr_send(this, Z_jm__getPermissions_0, [])]))
+  Null
+}
+

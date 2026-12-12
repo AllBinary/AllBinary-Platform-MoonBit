@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPMoonBit</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPMoonBit</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryMoonBitP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryMoonBitM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryMoonBitM</module>        
+
+        <module>../data/DataTableInterfacesMoonBitM</module>
+        
+        <module>../QueueJavaLibraryMoonBitM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryMoonBitM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryMoonBitM</module>
+
+        <module>../JavaUtilLibraryMoonBitM</module>
+        <module>../NullInitInfoJavaLibraryMoonBitM</module>        
+        <module>../InitInfoJavaLibraryMoonBitM</module>
+        <module>../PreLoaderHttpJavaLibraryMoonBitM</module>
+        
+        <module>../TagsBaseJavaLibraryMoonBitM</module>
+        <module>../CustomLoaderJavaLibraryMoonBitM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryMoonBitM</module>
+        <module>../logic/data/file/FileJavaLibraryMoonBitM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryMoonBitM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryMoonBitM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryMoonBitM</module>
+
+        <module>../VisualStyleJavaLibraryMoonBitM</module>
+
+        <module>../ConfigurationJavaLibraryMoonBitM</module>
+
+        <module>../VisualTransformBaseJavaLibraryMoonBitM</module>
+
+        <module>../CategoryBaseJavaLibraryMoonBitM</module>
+        <module>../CategoryJavaLibraryMoonBitM</module>
+
+        <module>../UserJavaLibraryMoonBitM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryMoonBitM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryMoonBitM</module>
+        <module>../PaymentGatewayJavaLibraryMoonBitM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryMoonBitM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryMoonBitM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryMoonBitM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryMoonBitM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryMoonBitM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryMoonBitM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryMoonBitM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryMoonBitM</module>
+        <module>../data/EntityVisualTransformJavaLibraryMoonBitM</module>
+        <module>../data/EntityUserJavaLibraryMoonBitM</module>
+        <module>../data/EntityWorkflowJavaLibraryMoonBitM</module>
+
+        <module>../SMTPConfigurationJavaLibraryMoonBitM</module>
+        <module>../SMTPBaseJavaLibraryMoonBitM</module>
+
+        <module>../VisualTransformJavaLibraryMoonBitM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryMoonBitM</module>
+        <module>../GatewayJavaLibraryMoonBitM</module>
+        
+        <module>../WorkflowBaseJavaLibraryMoonBitM</module>
+        <module>../WorkflowJavaLibraryMoonBitM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryMoonBitM</module>
+        <module>../BlisketPreVOJavaLibraryMoonBitM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryMoonBitM</module>
+
+        <module>../UserCommerceJavaLibraryMoonBitM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryMoonBitM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryMoonBitM</module>
+        <module>../BlisketBaseJavaLibraryMoonBitM</module>
+
+        <module>../logging/LoggingGAEAllMoonBitM</module>
+        <module>../BlisketJavaLibraryMoonBitM</module>
+        
+    </modules>
+
+</project>
+

@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMMoonBit</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMMoonBit</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryMoonBitM</module>
+        <module>../TempBaseJavaLibraryMoonBitM</module>
+        
+        <module>../../allbinary_src/LogMoonBitM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcMoonBitM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryMoonBitM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryMoonBitM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryMoonBitM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryMoonBitM</module>
+
+        <module>../ExceptionHTMLJavaLibraryMoonBitM</module>
+        <module>../J2MEExceptionLibraryMoonBitM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryMoonBitM</module>
+        <module>../J2MEUtilJavaLibraryMoonBitM</module>
+        <module>../J2MEColorJavaLibraryMoonBitM</module>
+        <module>../EventJ2MELibraryMoonBitM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryMoonBitM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryMoonBitM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryMoonBitM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryMoonBitM</module>-->
+        <module>../logging/LoggingNoneMoonBitM</module>
+        <module>../logging/LoggingJ2MEAllMoonBitM</module>
+        <module>../logging/LoggingJ2MEExceptionMoonBitM</module>
+        <!--<module>../logging/LoggingAndroidAllMoonBitM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionMoonBitM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryMoonBitM</module>
+        
+        <module>../lib/BaseMathLibraryMoonBitM</module>
+        <module>../lib/BasicMathLibraryMoonBitM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryMoonBitM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryMoonBitM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryMoonBitM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryMoonBitM</module>
+        <module>../time/TimeJavaLibraryMoonBitM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryMoonBitM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryMoonBitM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryMoonBitM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryMoonBitM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryMoonBitM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOMoonBitM</module>
+
+        <module>../lib/TrigBaseLibraryMoonBitM</module>
+
+    </modules>
+
+</project>
+

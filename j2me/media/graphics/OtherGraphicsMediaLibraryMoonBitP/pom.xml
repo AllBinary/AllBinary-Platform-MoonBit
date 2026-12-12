@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPMoonBit</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPMoonBit</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryMoonBitM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryMoonBitM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryMoonBitM</module>
+
+        <module>../../graphics/VectorJavaLibraryMoonBitM</module>
+
+        <module>../../graphics/BoundsJavaLibraryMoonBitM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryMoonBitM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryMoonBitM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryMoonBitM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryMoonBitM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workmoonbit/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryMoonBitM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workmoonbit/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryMoonBitM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryMoonBitM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryMoonBitM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryMoonBitM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryMoonBitM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryMoonBitM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workmoonbit/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryMoonBitM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryMoonBitM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryMoonBitM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryMoonBitM</module>
+
+    </modules>
+
+</project>
+

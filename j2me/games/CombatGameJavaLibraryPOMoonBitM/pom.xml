@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMMoonBit</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMMoonBit</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryMoonBitM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryMoonBitM</module>
+
+        <module>../../../physics/MovementJavaLibraryMoonBitM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryMoonBitM</module>
+        <module>../../games/PickupGameJavaLibraryMoonBitM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryMoonBitM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryMoonBitM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryMoonBitM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryMoonBitM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryMoonBitM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryMoonBitM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryMoonBitM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryMoonBitM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryMoonBitM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryMoonBitM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryMoonBitM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryMoonBitM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryMoonBitM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryMoonBitM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryMoonBitM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryMoonBitM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryMoonBitM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryMoonBitM</module>
+        <module>../../games/CollisionLibraryMoonBitM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryMoonBitM</module>
+
+        <module>../../games/PickupLayerJavaLibraryMoonBitM</module>
+
+        <module>../../games/DamageGameJavaLibraryMoonBitM</module>
+        <module>../../games/DropJavaLibraryMoonBitM</module>
+        <module>../../games/WeaponLayerJavaLibraryMoonBitM</module>
+
+        <module>../../games/CombatGameJavaLibraryMoonBitM</module>
+        <module>../../games/LifeJavaLibraryMoonBitM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryMoonBitM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryMoonBitM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryMoonBitM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryMoonBitM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryMoonBitM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryMoonBitM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryMoonBitM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryMoonBitM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackMoonBitP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workmoonbit/j2me/games/strategy/rts/RTSGameJavaLibraryMoonBitP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryMoonBitP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryMoonBitM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryMoonBitM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryMoonBitM</module>
+
+        <module>../../input/TrackingEventJavaLibraryMoonBitM</module>
+        <module>../../../game/behavior/BehaviorLibraryMoonBitP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryMoonBitP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryMoonBitM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryMoonBitM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryMoonBitM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryMoonBitM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

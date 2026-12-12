@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMMoonBit</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMMoonBit</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryMoonBitM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryMoonBitM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryMoonBitM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryMoonBitM</module>
+                <module>../../games/GameScoresLocalLibraryMoonBitM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryMoonBitM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryMoonBitM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryMoonBitM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryMoonBitM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryMoonBitM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryMoonBitM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryMoonBitM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryMoonBitM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryMoonBitM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workmoonbit/j2me/media/graphics/FormJMEJavaLibraryMoonBitM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workmoonbit/j2me/media/graphics/FormJSEJavaLibraryMoonBitM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryMoonBitM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryMoonBitM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryMoonBitM</module>-->
+
+        <!--
+                <module>../../../../workmoonbit/j2me/ScreenCaptureAndroidJavaLibraryMoonBitM</module>
+        -->
+    </modules>
+
+</project>
+

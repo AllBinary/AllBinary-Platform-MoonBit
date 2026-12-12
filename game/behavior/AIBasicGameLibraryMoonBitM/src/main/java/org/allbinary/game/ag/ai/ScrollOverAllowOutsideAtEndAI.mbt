@@ -1,0 +1,89 @@
+// Generated Code Do Not Modify
+
+//@class JcScrollOverAllowOutsideAtEndAI class
+//@sel Z_jinit__JcScrollOverAllowOutsideAtEndAI_2
+//@sel Z_jm__processAI_1
+let jsv_JcScrollOverAllowOutsideAtEndAI : FixedArray[JV] = [Null]
+let jci_JcScrollOverAllowOutsideAtEndAI : Ref[Bool] = { val: false }
+let jdc_JcScrollOverAllowOutsideAtEndAI : Ref[JDesc?] = { val: None }
+fn jdesc_JcScrollOverAllowOutsideAtEndAI() -> JDesc {
+  match jdc_JcScrollOverAllowOutsideAtEndAI.val {
+    Some(d) => d
+    None => {
+      let d = jr_desc_new("JcScrollOverAllowOutsideAtEndAI", "org.allbinary.game.ag.ai", "class", jhas_JcScrollOverAllowOutsideAtEndAI, jdisp_JcScrollOverAllowOutsideAtEndAI, jr_no_new_instance)
+      jdc_JcScrollOverAllowOutsideAtEndAI.val = Some(d)
+      d.set_super(jdesc_JcBasicAI())
+      d.link()
+      d
+    }
+  }
+}
+fn jss_JcScrollOverAllowOutsideAtEndAI() -> FixedArray[JV] raise JErr {
+  ignore(s_JcScrollOverAllowOutsideAtEndAI_m_jclinit_0())
+  jsv_JcScrollOverAllowOutsideAtEndAI
+}
+fn jhas_JcScrollOverAllowOutsideAtEndAI(s : Int) -> Bool {
+  match s {
+    Z_jinit__JcScrollOverAllowOutsideAtEndAI_2 | Z_jm__processAI_1 => true
+    _ => false
+  }
+}
+fn jdisp_JcScrollOverAllowOutsideAtEndAI(s : Int, this : JV, a : Array[JV]) -> JV raise JErr {
+  match s {
+    Z_jinit__JcScrollOverAllowOutsideAtEndAI_2 => i_JcScrollOverAllowOutsideAtEndAI_m_jinit__JcScrollOverAllowOutsideAtEndAI_2(this, a[0], a[1])
+    Z_jm__processAI_1 => i_JcScrollOverAllowOutsideAtEndAI_m_jm__processAI_1(this, a[0])
+    _ => jr_no_method(this, s)
+  }
+}
+fn s_JcScrollOverAllowOutsideAtEndAI_m_jclinit_0() -> JV raise JErr {
+  if !jci_JcScrollOverAllowOutsideAtEndAI.val {
+    jci_JcScrollOverAllowOutsideAtEndAI.val = true
+    ignore(s_JcBasicAI_m_jclinit_0())
+  }
+  Null
+}
+fn s_JcScrollOverAllowOutsideAtEndAI_m_jnew_2(a1 : JV, a2 : JV) -> JV raise JErr {
+  let mut v_l__ownerLayerInterface : JV = a1
+  let mut v_l__gameInput : JV = a2
+  ignore(s_JcScrollOverAllowOutsideAtEndAI_m_jclinit_0())
+  return { let jo1 = v_l__ownerLayerInterface; let jo2 = v_l__gameInput; ignore(s_JcScrollOverAllowOutsideAtEndAI_m_jclinit_0()); let jo3 = jr_alloc(jdesc_JcScrollOverAllowOutsideAtEndAI(), false); ignore(i_JcScrollOverAllowOutsideAtEndAI_m_jinit__JcScrollOverAllowOutsideAtEndAI_2(jo3, jo1, jo2)); jo3 }
+  Null
+}
+fn i_JcScrollOverAllowOutsideAtEndAI_m_jinit__JcScrollOverAllowOutsideAtEndAI_2(this : JV, a1 : JV, a2 : JV) -> JV raise JErr {
+  let mut v_l__ownerLayerInterface : JV = a1
+  let mut v_l__gameInput : JV = a2
+  ignore(i_JcBasicAI_m_jinit__JcBasicAI_2(this, v_l__ownerLayerInterface, v_l__gameInput))
+  Null
+}
+fn i_JcScrollOverAllowOutsideAtEndAI_m_jm__processAI_1(this : JV, a1 : JV) -> JV raise JErr {
+  let mut v_l__allBinaryLayerManager : JV = a1
+  let mut v_l__ownerLayerInterface : JV = Null
+  let mut v_l__x : JV = Null
+  let mut v_l__y : JV = Null
+  let mut v_l__width : JV = Null
+  let mut v_l__height : JV = Null
+  let mut v_l__displayInfo : JV = Null
+  if ((!jr_jeq(v_l__allBinaryLayerManager, Null) && !(jr_inst(v_l__allBinaryLayerManager, "JcAllBinaryLayerManager")))) {
+    return jr_supsend(this, jdesc_JcBasicAI(), Z_jm__processAI_1, [v_l__allBinaryLayerManager])
+  }
+  v_l__ownerLayerInterface = jr_send(this, Z_jm__getOwnerLayerInterface_0, [])
+  v_l__x = jr_send(v_l__ownerLayerInterface, Z_jm__getXP_0, [])
+  v_l__y = jr_send(v_l__ownerLayerInterface, Z_jm__getYP_0, [])
+  v_l__width = jr_send(v_l__ownerLayerInterface, Z_jm__getWidth_0, [])
+  v_l__height = jr_send(v_l__ownerLayerInterface, Z_jm__getHeight_0, [])
+  v_l__displayInfo = s_JcDisplayInfoSingleton_m_jm__getInstance_0()
+  if jr_gt(v_l__x, jr_send(v_l__displayInfo, Z_jm__getLastWidth_0, [])) {
+    ignore(jr_send(v_l__ownerLayerInterface, Z_jm__setPosition_3, [jr_neg(v_l__width, 'i'), v_l__y, jr_send(v_l__ownerLayerInterface, Z_jm__getZP_0, [])]))
+  }
+  if jr_gt(v_l__y, jr_send(v_l__displayInfo, Z_jm__getLastHeight_0, [])) {
+    ignore(jr_send(v_l__ownerLayerInterface, Z_jm__setPosition_3, [v_l__x, jr_neg(v_l__height, 'i'), jr_send(v_l__ownerLayerInterface, Z_jm__getZP_0, [])]))
+  }
+  if jr_lt(v_l__x, jr_neg(v_l__width, 'i')) {
+    ignore(jr_send(v_l__ownerLayerInterface, Z_jm__setPosition_3, [jr_op_add_i(jr_send(v_l__displayInfo, Z_jm__getLastWidth_0, []), v_l__width), v_l__y, jr_send(v_l__ownerLayerInterface, Z_jm__getZP_0, [])]))
+  }
+  if jr_lt(v_l__y, jr_neg(v_l__height, 'i')) {
+    ignore(jr_send(v_l__ownerLayerInterface, Z_jm__setPosition_3, [v_l__x, jr_op_add_i(jr_send(v_l__displayInfo, Z_jm__getLastHeight_0, []), v_l__height), jr_send(v_l__ownerLayerInterface, Z_jm__getZP_0, [])]))
+  }
+  Null
+}
+
